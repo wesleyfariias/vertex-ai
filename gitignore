@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist-info/
+
+# Secrets / env
+.env
+*.secret
+*.key
+
+# Node (se existir)
+node_modules/
+dist/
+build/
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+
+# ADK / Cloud (artefatos locais ok, mas ignore segredos)
+# (mantenha .gcloudignore e .dockerignore no repo, mas não suba .env)
